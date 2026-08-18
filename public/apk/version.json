@@ -1,0 +1,20 @@
+{
+  "appName": "নামোশংকরবাটি উচ্চ বিদ্যালয় — ১০০ বছর পূর্তি",
+  "packageName": "com.nsh.centenary",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdkVersion": 21,
+  "targetSdkVersion": 34,
+  "releaseDate": "2026-08-18T14:28:07.148Z",
+  "apkFileName": "nsh-100-app.apk",
+  "apkUrl": "/apk/nsh-100-app.apk",
+  "fileSizeBytes": 1048576,
+  "features": [
+    "Unified Database & Same Host with Live Sync",
+    "Zero Data Duplication (Mobile Number Deduplication)",
+    "Full Real-time Event Streaming (Server-Sent Events)",
+    "Offline E-Pass Wallet with High-Res QR Code",
+    "Built-in Festival Gate Camera QR Scanner",
+    "Searchable Alumni Directory & Live Memory Wall"
+  ]
+}

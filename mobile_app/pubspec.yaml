@@ -1,0 +1,30 @@
+name: nsh_100_app
+description: "নামোশংকরবাটি উচ্চ বিদ্যালয় — ১০০ বছর পূর্তি উৎসবের অফিশিয়াল মোবাইল অ্যাপ"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.1
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.1.1
+  shared_preferences: ^2.2.3
+  intl: ^0.19.0
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.3.1
+  flutter_staggered_animations: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/

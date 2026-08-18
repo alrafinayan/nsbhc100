@@ -1,0 +1,57 @@
+{
+  "name": "নামোশংকরবাটি উচ্চ বিদ্যালয় — ১০০ বছর পূর্তি",
+  "short_name": "NSH 100",
+  "description": "নামোশংকরবাটি উচ্চ বিদ্যালয় ১০০ বছর পূর্তি উৎসবের অফিসিয়াল মোবাইল অ্যাপ। রেজিস্ট্রেশন, ই-পাস, লাইভ গেট স্ক্যান ও স্মৃতিচারণ।",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#07061e",
+  "theme_color": "#07061e",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "bn",
+  "categories": ["events", "education", "social"],
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "নিবন্ধন করুন (Register)",
+      "short_name": "নিবন্ধন",
+      "description": "শতবর্ষ উৎসবে নতুন নিবন্ধন করুন",
+      "url": "/register",
+      "icons": [{ "src": "/images/logo.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "আমার ই-পাস (E-Pass)",
+      "short_name": "ই-পাস",
+      "description": "আপনার ডিজিটাল প্রবেশপত্র দেখুন",
+      "url": "/verify",
+      "icons": [{ "src": "/images/logo.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "গেট স্ক্যানার (Gate Scan)",
+      "short_name": "স্ক্যানার",
+      "description": "প্রবেশপথে কিউআর কোড স্ক্যান করুন",
+      "url": "/app?tab=scanner",
+      "icons": [{ "src": "/images/logo.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "স্মৃতিচারণ (Memories)",
+      "short_name": "স্মৃতিচারণ",
+      "description": "শতবর্ষের স্মৃতি দেওয়াল দেখুন",
+      "url": "/memories",
+      "icons": [{ "src": "/images/logo.png", "sizes": "192x192" }]
+    }
+  ]
+}
