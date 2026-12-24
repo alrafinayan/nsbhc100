@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NSH 100 — Namoshankarbati High School Centenary
 
-## Getting Started
+Official event website for the 100th anniversary celebration of **Namoshankarbati High School** (1927–2027) — *এক শতাব্দীর গৌরব, ঐতিহ্য ও ভালোবাসার মিলনমেলা*.
 
-First, run the development server:
+Live site: https://nsbhc100-xdze.vercel.app
+
+## About
+
+This Next.js application brings together a century of the school's history for students, teachers and alumni: the story of the school from its foundation through the Language Movement and the Liberation War to the centenary festival, event information, a photo gallery, alumni pages and contact details, in Bangla and English.
+
+## Tech stack
+
+- **Next.js** (App Router) with **TypeScript**
+- **Prisma** for data access
+- **Tailwind CSS** for styling
+- Deployed on **Vercel**
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Generate the Prisma client and build for production |
+| `npm run start` | Start the production server |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built and maintained by [Al Rafi Nayan](https://github.com/alrafinayan).
