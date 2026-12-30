@@ -36,3 +36,9 @@ Open http://localhost:3000 in your browser.
 ## Author
 
 Built and maintained by [Al Rafi Nayan](https://github.com/alrafinayan).
+
+## License
+
+The project's source code is available under the [MIT License](LICENSE).
+This license does not cover school logos, photographs, event content or personal data.
+Third-party components retain their own licenses.
