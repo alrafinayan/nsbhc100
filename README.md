@@ -2,7 +2,9 @@
 
 Official event website for the 100th anniversary celebration of **Namoshankarbati High School** (1927–2027) — *এক শতাব্দীর গৌরব, ঐতিহ্য ও ভালোবাসার মিলনমেলা*.
 
-Live site: https://nsbhc100-xdze.vercel.app
+[Live site](https://nsbhc100-xdze.vercel.app) · [Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/alrafinayan/nsbhc100/issues/new?template=bug_report.md)
+
+বাংলা ও ইংরেজিতে বিদ্যালয়ের ইতিহাস, অনুষ্ঠানসূচি, নিবন্ধন ও প্রবেশপত্র যাচাইয়ের ওয়েবসাইট। বাংলায়ও সমস্যা জানাতে পারেন।
 
 ## About
 
@@ -15,14 +17,37 @@ This Next.js application brings together a century of the school's history for s
 - **Tailwind CSS** for styling
 - Deployed on **Vercel**
 
+## Find your way around
+
+| Area | Route | Source |
+| --- | --- | --- |
+| School history | /history | [History page](src/app/history/page.tsx) |
+| Event programme | /schedule | [Schedule page](src/app/schedule/page.tsx) |
+| Registration | /register | [Registration page](src/app/register/page.tsx) |
+| Pass verification | /verify | [Verification page](src/app/verify/page.tsx) |
+| Bangla and English text | Shared | [Translations](src/lib/translations.ts) |
+
 ## Getting started
 
+Use Node.js 24 and npm. To check translations without installing dependencies or connecting to a database, run the following from the repository root.
+
 ```bash
-npm install
+git clone https://github.com/alrafinayan/nsbhc100.git
+cd nsbhc100
+node --test tests/translations.test.mjs
+```
+
+To preview the web app locally, continue in the same directory.
+
+
+```bash
+npm ci
 npm run dev
 ```
 
 Open http://localhost:3000 in your browser.
+
+A page rendering locally does not confirm that data is saved. For data-backed testing, use a separate test environment with synthetic records. Review [database configuration](src/lib/db.ts), the [PostgreSQL schema](prisma/schema.prisma) and [Supabase configuration](src/lib/supabase.ts) before testing registration or verification. Keep local settings in `.env.local` and never commit credentials.
 
 ## Scripts
 
